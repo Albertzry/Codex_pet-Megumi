@@ -1,0 +1,14 @@
+Use case: stylized-concept
+Asset type: first static character design for a Codex desktop pet
+Primary request: Create a pixel-art Codex pet version of Megumi Kato from Saekano, staying very close to the character identity in the provided references. This is a single static approval image, not an animation sheet.
+Input images:
+Image 1: strongest face and mood reference, especially Megumi Kato's short dark-brown bob hair, soft bangs, gentle brown eyes, white beret, pink cardigan, white blouse, delicate quiet expression.
+Image 2: strongest full-body outfit and silhouette reference, especially pink cardigan over white blouse, white skirt, schoolgirl proportions, reserved posture, calm expression.
+Image 3: ignore the sketch medium for style, but use it only as a reminder of the same character's face shape, bangs, beret, and quiet expression.
+Subject: A recognizable pixel-art Megumi Kato pet mascot: short dark brown bob haircut with soft side strands and bangs, gentle brown eyes, tiny calm mouth, faint blush, white beret, muted salmon-pink cardigan, white collared blouse, small dark ribbon tie, white flared skirt, simple black Mary Jane shoes and white socks. Her pose is reserved and modest, standing front-facing with a slight three-quarter angle, one hand lightly holding a shoulder bag strap or cardigan edge, the other relaxed. Keep the expression understated and neutral-cute, not exaggerated.
+Style/medium: high-quality Japanese pixel art sprite, crisp square pixels, no anti-aliasing, clean readable silhouette, soft low-saturation anime palette. Use a modern 32-bit / 64-bit pixel game character style rather than rough 8-bit.
+Composition/framing: one centered full-body character only, generous padding, plain white or transparent-feeling background, no scene. The character should read clearly when reduced to a 192x208 Codex pet cell. Make the body compact enough for pet animation, but do not make her generic or overly chibi; preserve Megumi Kato's recognizable outfit and hair.
+Lighting/mood: calm, quiet, gentle, subtle, understated.
+Quality: high
+Constraints: single static sprite concept only; no grid, no multiple poses, no text, no watermark, no flowers, no scenery, no UI, no extra characters. Keep the character identity close to Megumi Kato, especially hair shape, beret, cardigan, blouse, white skirt, reserved expression, and soft presence.
+Avoid: sketch style, painterly anime illustration, photorealism, 3D, generic brown-haired girl, wrong hair color, long hair, loud smile, wink, magical-girl costume, complex props, background landscape, cherry blossoms, thick black cartoon outline, blurry pixels, anti-aliased smooth illustration.

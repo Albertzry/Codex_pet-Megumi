@@ -1,0 +1,7 @@
+.DS_Store
+.codex_deps/
+runs/
+output/
+tools/
+prompts/
+*.tmp
